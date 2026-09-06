@@ -10,7 +10,7 @@ import interviewRouter from "./routes/interview.route.js"
 import paymentRouter from "./routes/payment.route.js"
 
 const app = express()
-app.use(cors({
+app.use(cors({  
     origin:"https://interview-iq-536y.onrender.com",
     credentials:true
 }))
